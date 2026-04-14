@@ -1,0 +1,21 @@
+table{
+	margin: 0 auto;
+	padding-top: 30px;
+}
+
+.aboutme{
+	background-color: deepskyblue;
+	padding: 50px 20px;
+}
+
+.profile-picture{
+	width: 200px;
+	height: 200px;
+	margin: 20px auto;
+	border-radius: 50%;
+}
+
+.about-Jay{
+	width: 50%;
+	margin: auto;
+}
